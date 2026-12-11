@@ -29,6 +29,23 @@ Turn a fuzzy research question into a structured 6-field brief — or honestly r
 
 [→ See `research-planning/skills/research-planning/SKILL.md` for the full workflow definition.](research-planning/skills/research-planning/SKILL.md)
 
+### run-user-interviews-study
+
+Run a study in User Interviews from your AI tool: plan it, build the draft, launch it, and manage participants through the User Interviews MCP. Checks first whether your team uses the User Interviews panel, Research Hub or both, and only runs Research Hub steps if you have it.
+
+- **Surfaces:** Claude Code (plugin) · Claude.ai chat (skill)
+- **Requires:** the [User Interviews MCP](https://help.usertesting.com/hc/en-us/articles/38161610577693-Launch-studies-from-your-AI-tool-with-the-User-Interviews-MCP), connected and turned on for your organization.
+- **Install in Claude Code:**
+  ```
+  /plugin marketplace add user-interviews/research-skills
+  /plugin install run-user-interviews-study
+  ```
+- **Install in Claude.ai:** Build the ZIP (`./scripts/build-skill-zip.sh run-user-interviews-study` from repo root), then upload at Settings → Customize → Skills.
+- **Before first use:** fill in the Team settings at the top of the SKILL.md (default team, incentive rates, research ops guidance).
+- **Best for:** anyone recruiting and running studies in User Interviews who wants to do it from their AI tool.
+
+[→ See `run-user-interviews-study/skills/run-user-interviews-study/SKILL.md` for the full workflow definition.](run-user-interviews-study/skills/run-user-interviews-study/SKILL.md)
+
 ## What's coming
 
 This repo is being built workflow-by-workflow. Other research workflows are in design and prototyping; specifics will land here as they ship. The pattern stays the same: each new workflow gets its own top-level folder, install paths for the surfaces it ships on, and a card in this README.
@@ -49,6 +66,9 @@ research-skills/
 │       ├── SKILL.md
 │       ├── references/                    # methodology references
 │       └── assets/                        # templates + version metadata
+├── run-user-interviews-study/             # WORKFLOW — full plugin package
+│   ├── .claude-plugin/plugin.json
+│   └── skills/run-user-interviews-study/  # SKILL.md + references/
 └── dist/                                  # build artifacts (git-ignored)
 ```
 

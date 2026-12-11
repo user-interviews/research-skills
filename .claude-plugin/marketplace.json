@@ -22,6 +22,19 @@
         "url": "https://www.userinterviews.com"
       },
       "license": "MIT"
+    },
+    {
+      "name": "run-user-interviews-study",
+      "source": "./run-user-interviews-study",
+      "description": "Run a study in User Interviews from your AI tool through the User Interviews MCP. Checks whether your team uses the User Interviews panel, Research Hub or both, helps decide whether research is the right move, picks the study type and sample size, writes the screener and guide, then builds the draft, launches it, invites from Research Hub if you use it, and reviews and messages participants. Never launches, invites, approves or spends without your OK.",
+      "version": "0.1.0",
+      "category": "research",
+      "keywords": ["research", "user-interviews", "mcp", "recruiting", "research-hub", "screener", "ux-research", "user-research"],
+      "author": {
+        "name": "User Interviews",
+        "url": "https://www.userinterviews.com"
+      },
+      "license": "MIT"
     }
   ]
 }
